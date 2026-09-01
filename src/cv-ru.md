@@ -8,6 +8,12 @@
 
 ### Бэкенд разработчик для Томского Политехнического Университета
 
+*(Август 2026 - Настоящее время)*
+
+**Стек:** Scala | Cats Effect | Http4s | Tapir | Doobie | Postgresql | Meilisearch | Docker
+
+### Бэкенд разработчик для Томского Политехнического Университета
+
 *(Июль 2025 - Сентябрь 2025)*
 
 **Стек:** Scala | Cats Effect | Http4s | Doobie | Postgresql | Docker
